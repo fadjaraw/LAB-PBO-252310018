@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="PRAKTIKUM/PRAKTIKUM_3/src"/>
+	<classpathentry kind="src" path="PRAKTIKUM/PRAKTIKUM_4/src"/>
+	<classpathentry kind="src" path="PRAKTIKUM/PRAKTIKUM_5/src"/>
+	<classpathentry kind="src" path="PRAKTIKUM/PRAKTIKUM_8/src/main/java"/>
+	<classpathentry kind="src" path="PRAKTIKUM/PRAKTIKUM_8/src/test/java"/>
+	<classpathentry kind="src" path="PRAKTIKUM/PRAKTIKUM_9/src/main/java"/>
+	<classpathentry kind="src" path="PRAKTIKUM/PRAKTIKUM_9/src/test/java"/>
+	<classpathentry kind="src" path="QUIZ/QUIZ_1/src"/>
+	<classpathentry kind="src" path="QUIZ/QUIZ_2/src/main/java"/>
+	<classpathentry kind="src" path="QUIZ/QUIZ_2/src/test/java"/>
+	<classpathentry kind="src" path="TUGAS/PBO-252310018-MAVEN/src/main/java"/>
+	<classpathentry kind="src" path="TUGAS/PBO-252310018-MAVEN/src/test/java"/>
+	<classpathentry kind="src" path="TUGAS/Pembelajaran-01-Runtunan/src"/>
+	<classpathentry kind="src" path="TUGAS/Pembelajaran-02-Selection-Repetition/src"/>
+	<classpathentry kind="src" path="TUGAS/Pembelajaran-3-Swing-1/src"/>
+	<classpathentry kind="src" path="TUGAS/Pembelajaran-4-Array/src"/>
+	<classpathentry kind="output" path="PRAKTIKUM/PRAKTIKUM_3/bin"/>
+</classpath>
